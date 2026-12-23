@@ -1,0 +1,902 @@
+[
+  {
+    "name": "Adajan",
+    "slug": "electrician-in-adajan",
+    "near": [
+      "Pal",
+      "Rander",
+      "Palanpur Patia"
+    ],
+    "summary": "In an Adajan society, a power cut can affect one flat, one wing or a whole block. Check with the desk about shared outages before arranging a private visit.",
+    "question": "Can you check a single dark room?",
+    "answer": "Mention which lights still work and whether the society has reported a supply issue.",
+    "services": [
+      "power-failure-troubleshooting",
+      "electrical-fault-finding",
+      "switch-and-socket-repair"
+    ],
+    "published": true
+  },
+  {
+    "name": "Pal",
+    "slug": "electrician-in-pal",
+    "near": [
+      "Adajan",
+      "Gaurav Path",
+      "Palanpur"
+    ],
+    "summary": "For a Pal flat at handover, mark the kitchen, TV and AC positions on the builder’s drawing before the furniture order is final.",
+    "question": "What if the wardrobes are already installed?",
+    "answer": "Show the nearest accessible points so surface routes can be considered.",
+    "services": [
+      "residential-electrician",
+      "ac-electrical-point-installation",
+      "switchboard-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Palanpur",
+    "slug": "electrician-in-palanpur",
+    "near": [
+      "Palanpur Patia",
+      "Gaurav Path",
+      "Adajan"
+    ],
+    "summary": "For renovations around Palanpur, list which switchboards will stay and which walls will change. This separates rewiring from simple plate replacement.",
+    "question": "Can we keep old concealed pipes?",
+    "answer": "An inspection can establish whether the routes are clear and suitable for new conductors.",
+    "services": [
+      "house-wiring",
+      "complete-home-rewiring",
+      "office-electrical-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Palanpur Patia",
+    "slug": "electrician-in-palanpur-patia",
+    "near": [
+      "Palanpur",
+      "Rander",
+      "Adajan"
+    ],
+    "summary": "If your entrance is off the Palanpur Patia junction, send the building name and approach lane. For a shop, include the shutter opening time.",
+    "question": "Can work finish before opening?",
+    "answer": "Ask for the expected interruption after describing the work and access window.",
+    "services": [
+      "shop-electrical-installation",
+      "switch-and-socket-repair",
+      "tube-light-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Jahangirpura",
+    "slug": "electrician-in-jahangirpura",
+    "near": [
+      "Rander",
+      "Palanpur",
+      "Gaurav Path"
+    ],
+    "summary": "For a parking charger in Jahangirpura, identify the meter room, assigned bay and any stretch across a shared driveway before requesting an estimate.",
+    "question": "Do we need the society manager?",
+    "answer": "Arrange permission and access for any common cable tray or meter room.",
+    "services": [
+      "ev-charger-installation",
+      "electrical-load-assessment",
+      "electrical-earthing"
+    ],
+    "published": true
+  },
+  {
+    "name": "Rander",
+    "slug": "electrician-in-rander",
+    "near": [
+      "Adajan",
+      "Jahangirpura",
+      "Palanpur Patia"
+    ],
+    "summary": "For a multi-floor home in Rander, note which floor loses power and whether separate boards serve each level. This helps locate the fault boundary.",
+    "question": "Can two floors be checked together?",
+    "answer": "Include access to both floors and their supply points in the visit request.",
+    "services": [
+      "electrical-fault-finding",
+      "distribution-board-installation",
+      "complete-home-rewiring"
+    ],
+    "published": true
+  },
+  {
+    "name": "Gaurav Path",
+    "slug": "electrician-in-gaurav-path",
+    "near": [
+      "Pal",
+      "Palanpur",
+      "Adajan"
+    ],
+    "summary": "Along Gaurav Path, send the project name and gate nearest your tower. For a ceiling fit-out, include a reflected ceiling plan if available.",
+    "question": "When do you need profile measurements?",
+    "answer": "Share the planned channel runs before the ceiling team closes the recesses.",
+    "services": [
+      "profile-light-installation",
+      "led-strip-light-installation",
+      "ceiling-fan-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "City Light",
+    "slug": "electrician-in-city-light",
+    "near": [
+      "New City Light",
+      "Ghod Dod Road",
+      "Bhatar"
+    ],
+    "summary": "For a lighting refresh in City Light, distinguish lamps that need replacement from fittings that need repositioning over counters or seating.",
+    "question": "Can we change lighting colour room by room?",
+    "answer": "Group the existing lights by room and note the desired shade for each group.",
+    "services": [
+      "led-light-installation",
+      "cob-light-installation",
+      "decorative-lighting"
+    ],
+    "published": true
+  },
+  {
+    "name": "New City Light",
+    "slug": "electrician-in-new-city-light",
+    "near": [
+      "City Light",
+      "Althan",
+      "Bhatar"
+    ],
+    "summary": "For a New City Light apartment, mark any new air conditioners and water heaters alongside the existing loads before requesting new points.",
+    "question": "Can both appliances be assessed together?",
+    "answer": "Share their model numbers and the sanctioned load if known.",
+    "services": [
+      "electrical-load-assessment",
+      "ac-electrical-point-installation",
+      "geyser-electrical-point-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Athwa",
+    "slug": "electrician-in-athwa",
+    "near": [
+      "Athwalines",
+      "Umra",
+      "Majura Gate"
+    ],
+    "summary": "For an Athwa office with a reception and back rooms, identify which equipment needs uninterrupted power and who approves a shutdown.",
+    "question": "Can a visit be arranged around meetings?",
+    "answer": "Give two preferred windows and identify rooms that must remain available.",
+    "services": [
+      "office-electrical-installation",
+      "inverter-installation",
+      "electrical-maintenance"
+    ],
+    "published": true
+  },
+  {
+    "name": "Athwalines",
+    "slug": "electrician-in-athwalines",
+    "near": [
+      "Athwa",
+      "Nanpura",
+      "Ghod Dod Road"
+    ],
+    "summary": "When planning an Athwalines office repair, identify whether the faulty point belongs to the tenant or the building, especially for corridor lights.",
+    "question": "Who arranges access to a shared board?",
+    "answer": "Ask the caretaker to attend if the board is in a locked common room.",
+    "services": [
+      "commercial-electrician",
+      "electrical-fault-finding",
+      "distribution-board-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Ghod Dod Road",
+    "slug": "electrician-in-ghod-dod-road",
+    "near": [
+      "City Light",
+      "Athwalines",
+      "Parle Point"
+    ],
+    "summary": "For a display on Ghod Dod Road, send a photo of the shopfront and the product shelves that need light. Include any signage timer in the job list.",
+    "question": "Can you review glare on the window?",
+    "answer": "Describe where customers stand and when reflections are most noticeable.",
+    "services": [
+      "shop-electrical-installation",
+      "cob-light-installation",
+      "led-light-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Bhatar",
+    "slug": "electrician-in-bhatar",
+    "near": [
+      "City Light",
+      "Althan",
+      "Majura Gate"
+    ],
+    "summary": "In a Bhatar kitchen remodel, the counter height and appliance doors determine where accessible sockets can go. Share the cabinet drawing before cutting panels.",
+    "question": "Should the chimney point be included?",
+    "answer": "Mark all fixed appliances and their service access on the drawing.",
+    "services": [
+      "switchboard-installation",
+      "electrical-load-assessment",
+      "exhaust-fan-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Parle Point",
+    "slug": "electrician-in-parle-point",
+    "near": [
+      "Umra",
+      "Piplod",
+      "Ghod Dod Road"
+    ],
+    "summary": "For a Parle Point dining area, confirm the final table centre and ceiling height before planning a pendant or chandelier visit.",
+    "question": "Can the light hang off the existing centre?",
+    "answer": "An installer needs to assess the support at the proposed hanging position.",
+    "services": [
+      "chandelier-installation",
+      "decorative-lighting",
+      "profile-light-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Umra",
+    "slug": "electrician-in-umra",
+    "near": [
+      "Athwa",
+      "Parle Point",
+      "Piplod"
+    ],
+    "summary": "For a property in Umra with a terrace or balcony, note rain exposure and any past water entry before selecting outdoor fittings.",
+    "question": "What if a light has filled with water?",
+    "answer": "Stay away from the wet fitting and ask for a professional assessment.",
+    "services": [
+      "outdoor-and-garden-lighting",
+      "electrical-safety-inspection",
+      "electrical-fault-finding"
+    ],
+    "published": true
+  },
+  {
+    "name": "Piplod",
+    "slug": "electrician-in-piplod",
+    "near": [
+      "Dumas Road",
+      "Parle Point",
+      "Vesu"
+    ],
+    "summary": "For maintenance in Piplod, group tasks by room and flag any fittings above fixed furniture or a stair opening that need special access.",
+    "question": "Can one visit cover a fan and lights?",
+    "answer": "List both jobs and any height restrictions so the team can plan access.",
+    "services": [
+      "electrical-maintenance",
+      "ceiling-fan-repair",
+      "led-light-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Vesu",
+    "slug": "electrician-in-vesu",
+    "near": [
+      "VIP Road",
+      "Althan",
+      "Piplod"
+    ],
+    "summary": "For a Vesu tower visit, include the tower letter, service lift rules and interior work hours. Mention whether the job is inside the flat or in basement parking.",
+    "question": "Can you assess a basement cable route?",
+    "answer": "Arrange access at both the meter and the parking bay for a route survey.",
+    "services": [
+      "ev-charger-installation",
+      "electrical-renovation-services",
+      "profile-light-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Althan",
+    "slug": "electrician-in-althan",
+    "near": [
+      "Vesu",
+      "New City Light",
+      "Bhatar"
+    ],
+    "summary": "For a new Althan home, compare the builder’s point schedule with your appliance list before booking extra switches or circuits.",
+    "question": "What if the builder handover is pending?",
+    "answer": "Share the proposed handover date and confirm when outside trades may enter.",
+    "services": [
+      "house-wiring",
+      "switchboard-installation",
+      "ac-electrical-point-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "VIP Road",
+    "slug": "electrician-in-vip-road",
+    "near": [
+      "Vesu",
+      "Althan",
+      "Sarsana"
+    ],
+    "summary": "On VIP Road, include the nearest cross road and building entry. Clinics and offices should also identify any equipment that cannot be interrupted.",
+    "question": "Can work be split by room?",
+    "answer": "A phased plan depends on which rooms share a circuit.",
+    "services": [
+      "office-electrical-installation",
+      "commercial-electrician",
+      "inverter-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Dumas Road",
+    "slug": "electrician-in-dumas-road",
+    "near": [
+      "Piplod",
+      "Magdalla",
+      "Vesu"
+    ],
+    "summary": "Dumas Road covers a long stretch. A map pin and the property gate help confirm reach, especially for a large site with several entrances.",
+    "question": "What details help with entrance lighting?",
+    "answer": "Share gate width, fixture height and whether the run crosses a driveway.",
+    "services": [
+      "outdoor-and-garden-lighting",
+      "cctv-camera-installation",
+      "festival-lighting-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Sarsana",
+    "slug": "electrician-in-sarsana",
+    "near": [
+      "VIP Road",
+      "Magdalla",
+      "Vesu"
+    ],
+    "summary": "For a Sarsana event or temporary display, include venue power rules, access passes, setup time and when the fittings must be removed.",
+    "question": "Can we request setup and removal?",
+    "answer": "Include both dates and the venue technical contact in your enquiry.",
+    "services": [
+      "festival-lighting-installation",
+      "decorative-lighting",
+      "electrical-load-assessment"
+    ],
+    "published": true
+  },
+  {
+    "name": "Magdalla",
+    "slug": "electrician-in-magdalla",
+    "near": [
+      "Dumas Road",
+      "Sarsana",
+      "Piplod"
+    ],
+    "summary": "For a Magdalla workspace, separate office point repairs from jobs involving site machinery. Access rules and authorisation can differ.",
+    "question": "Do you cover restricted equipment rooms?",
+    "answer": "Confirm the equipment type and access requirements before any visit is agreed.",
+    "services": [
+      "commercial-electrician",
+      "office-electrical-installation",
+      "electrical-load-assessment"
+    ],
+    "published": true
+  },
+  {
+    "name": "Majura Gate",
+    "slug": "electrician-in-majura-gate",
+    "near": [
+      "Athwa",
+      "Bhatar",
+      "Nanpura"
+    ],
+    "summary": "For work near Majura Gate, send the building and floor with the nearest entrance. Record whether a fault affects the reception, office or common staircase.",
+    "question": "Can you check an intermittent office trip?",
+    "answer": "Note the time and equipment in use without reproducing the fault.",
+    "services": [
+      "electrical-fault-finding",
+      "mcb-installation-and-replacement",
+      "office-electrical-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Nanpura",
+    "slug": "electrician-in-nanpura",
+    "near": [
+      "Athwalines",
+      "Majura Gate",
+      "Gopipura"
+    ],
+    "summary": "For a Nanpura repair above a shop, identify the residential staircase and whether the home and shop use separate meters.",
+    "question": "Can you quote the two units separately?",
+    "answer": "Request separate scopes for each unit and arrange access to both.",
+    "services": [
+      "electrical-repair",
+      "power-failure-troubleshooting",
+      "shop-electrical-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Gopipura",
+    "slug": "electrician-in-gopipura",
+    "near": [
+      "Nanpura",
+      "Majura Gate",
+      "Athwa"
+    ],
+    "summary": "For a Gopipura home where wall cutting is limited, discuss surface trunking and reuse of existing routes before settling on a wiring plan.",
+    "question": "Can original finishes be protected?",
+    "answer": "Mark walls that must stay intact so routing options can be compared.",
+    "services": [
+      "complete-home-rewiring",
+      "electrical-renovation-services",
+      "switchboard-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Udhna",
+    "slug": "electrician-in-udhna",
+    "near": [
+      "Bhestan",
+      "Pandesara",
+      "Limbayat"
+    ],
+    "summary": "For an Udhna workshop, separate machine supply details from ordinary lighting and office jobs. Provide the site supervisor’s shutdown window.",
+    "question": "Can we request a load review first?",
+    "answer": "Send an equipment schedule and identify loads used at the same time.",
+    "services": [
+      "electrical-load-assessment",
+      "three-phase-electrical-services",
+      "commercial-electrician"
+    ],
+    "published": true
+  },
+  {
+    "name": "Bhestan",
+    "slug": "electrician-in-bhestan",
+    "near": [
+      "Udhna",
+      "Pandesara",
+      "Sachin"
+    ],
+    "summary": "For a Bhestan rental handover, list broken accessories and mark any owner-supplied fittings so the repair quote can distinguish parts from labour.",
+    "question": "Can a tenant request repairs?",
+    "answer": "Confirm owner approval for changes to fixed wiring before scheduling.",
+    "services": [
+      "switch-and-socket-repair",
+      "residential-electrician",
+      "electrical-safety-inspection"
+    ],
+    "published": true
+  },
+  {
+    "name": "Pandesara",
+    "slug": "electrician-in-pandesara",
+    "near": [
+      "Bhestan",
+      "Udhna",
+      "Sachin"
+    ],
+    "summary": "For a Pandesara commercial unit, identify the incoming board and the tenant work area on the site plan. Note any permit needed for entry.",
+    "question": "Is industrial machine servicing included?",
+    "answer": "Confirm the exact scope first. Building electrical work and specialist machine repair are separate tasks.",
+    "services": [
+      "commercial-electrician",
+      "distribution-board-installation",
+      "three-phase-electrical-services"
+    ],
+    "published": true
+  },
+  {
+    "name": "Sachin",
+    "slug": "electrician-in-sachin",
+    "near": [
+      "Bhestan",
+      "Pandesara",
+      "Udhna"
+    ],
+    "summary": "For a Sachin enquiry, include the estate, plot number or residential society name. Confirm the travel window before planning any outage.",
+    "question": "Can we arrange an initial survey?",
+    "answer": "Share site access requirements and whether a responsible person will be present.",
+    "services": [
+      "electrical-load-assessment",
+      "electrical-maintenance",
+      "new-building-electrical-wiring"
+    ],
+    "published": true
+  },
+  {
+    "name": "Katargam",
+    "slug": "electrician-in-katargam",
+    "near": [
+      "Ved Road",
+      "Singanpor",
+      "Dabholi"
+    ],
+    "summary": "For a Katargam shop with bright counter lighting, note the surface colours and the parts of the display that look uneven.",
+    "question": "Can different shelves have separate switches?",
+    "answer": "Ask for display zones to be marked on the circuit plan before installation.",
+    "services": [
+      "shop-electrical-installation",
+      "led-strip-light-installation",
+      "cob-light-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Varachha",
+    "slug": "electrician-in-varachha",
+    "near": [
+      "Kapodra",
+      "Nana Varachha",
+      "Puna"
+    ],
+    "summary": "For a Varachha commercial floor, note the number of workstations, existing power strips and any planned seating changes.",
+    "question": "What if more desks are planned later?",
+    "answer": "Include the likely final desk count to reserve suitable cable paths.",
+    "services": [
+      "office-electrical-installation",
+      "switchboard-installation",
+      "electrical-load-assessment"
+    ],
+    "published": true
+  },
+  {
+    "name": "Mota Varachha",
+    "slug": "electrician-in-mota-varachha",
+    "near": [
+      "Amroli",
+      "Sarthana",
+      "Nana Varachha"
+    ],
+    "summary": "For an apartment in Mota Varachha, specify the society and tower so it is distinguished from Varachha Road. List essential backup points by room.",
+    "question": "Can I exclude kitchen sockets from backup?",
+    "answer": "Ask for a separate essential-load schedule showing the sockets to retain.",
+    "services": [
+      "inverter-installation",
+      "battery-installation",
+      "distribution-board-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Sarthana",
+    "slug": "electrician-in-sarthana",
+    "near": [
+      "Simada",
+      "Nana Varachha",
+      "Mota Varachha"
+    ],
+    "summary": "For a Sarthana flat under furnishing, coordinate fan hooks with wardrobes and loft doors to avoid conflicts after the ceiling is finished.",
+    "question": "Which measurements help for a fan?",
+    "answer": "Send the room width, ceiling height and position of nearby overhead cabinets.",
+    "services": [
+      "ceiling-fan-installation",
+      "profile-light-installation",
+      "electrical-renovation-services"
+    ],
+    "published": true
+  },
+  {
+    "name": "Simada",
+    "slug": "electrician-in-simada",
+    "near": [
+      "Sarthana",
+      "Nana Varachha",
+      "Puna"
+    ],
+    "summary": "For a Simada kitchen or utility area, check the planned exhaust opening against the cabinet elevation and external grille position.",
+    "question": "Can a window opening take a fan?",
+    "answer": "The frame, glazing and support need assessment before selecting a model.",
+    "services": [
+      "exhaust-fan-installation",
+      "switchboard-installation",
+      "led-light-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Kapodra",
+    "slug": "electrician-in-kapodra",
+    "near": [
+      "Varachha",
+      "Nana Varachha",
+      "Puna"
+    ],
+    "summary": "When arranging CCTV around a Kapodra entrance, mark where a face should be visible and where the recorder will be kept.",
+    "question": "Can I keep my existing recorder?",
+    "answer": "Share the model and camera types to check compatibility before buying hardware.",
+    "services": [
+      "cctv-camera-installation",
+      "video-doorbell-installation",
+      "electrical-maintenance"
+    ],
+    "published": true
+  },
+  {
+    "name": "Nana Varachha",
+    "slug": "electrician-in-nana-varachha",
+    "near": [
+      "Kapodra",
+      "Sarthana",
+      "Varachha"
+    ],
+    "summary": "For a Nana Varachha house with an upper-floor addition, note whether the extension will share the existing board or have independent controls.",
+    "question": "Can the old board support more points?",
+    "answer": "Capacity and circuit protection need assessment alongside the new floor plan.",
+    "services": [
+      "new-building-electrical-wiring",
+      "distribution-board-installation",
+      "electrical-load-assessment"
+    ],
+    "published": true
+  },
+  {
+    "name": "Dindoli",
+    "slug": "electrician-in-dindoli",
+    "near": [
+      "Godadara",
+      "Limbayat",
+      "Udhna"
+    ],
+    "summary": "For a Dindoli home with an unreliable fan, mention whether it uses a remote, a wall regulator or both, along with the model.",
+    "question": "Should I arrange a new regulator?",
+    "answer": "Wait for a compatibility check, particularly for electronically controlled fans.",
+    "services": [
+      "ceiling-fan-repair",
+      "ceiling-fan-installation",
+      "switch-and-socket-repair"
+    ],
+    "published": true
+  },
+  {
+    "name": "Godadara",
+    "slug": "electrician-in-godadara",
+    "near": [
+      "Dindoli",
+      "Parvat Patiya",
+      "Limbayat"
+    ],
+    "summary": "For a Godadara bathroom renovation, align the heater position, wall finish and control location before tile work begins.",
+    "question": "Can we plan the heater before purchase?",
+    "answer": "Shortlist models and send their ratings and dimensions to guide the site review.",
+    "services": [
+      "geyser-electrical-point-installation",
+      "electrical-earthing",
+      "rccb-and-rcbo-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Parvat Patiya",
+    "slug": "electrician-in-parvat-patiya",
+    "near": [
+      "Magob",
+      "Godadara",
+      "Puna"
+    ],
+    "summary": "For a Parvat Patiya shopfront, coordinate signboard power and lighting controls with the shutter path and the sign installer.",
+    "question": "Can the sign be controlled separately?",
+    "answer": "Mark the desired switch location and the route to the sign for inspection.",
+    "services": [
+      "shop-electrical-installation",
+      "outdoor-and-garden-lighting",
+      "switchboard-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Magob",
+    "slug": "electrician-in-magob",
+    "near": [
+      "Parvat Patiya",
+      "Puna",
+      "Godadara"
+    ],
+    "summary": "For a Magob stockroom, identify tall racks and loading aisles before arranging lighting or camera work at height.",
+    "question": "Should racks be emptied first?",
+    "answer": "Confirm the working area and equipment access with the installer before moving stock.",
+    "services": [
+      "cctv-camera-installation",
+      "tube-light-installation",
+      "commercial-electrician"
+    ],
+    "published": true
+  },
+  {
+    "name": "Amroli",
+    "slug": "electrician-in-amroli",
+    "near": [
+      "Kosad",
+      "Mota Varachha",
+      "Katargam"
+    ],
+    "summary": "For an Amroli house with multiple levels, list the lights and fans needed on backup on each floor and where the inverter can be placed.",
+    "question": "Can runtime be estimated remotely?",
+    "answer": "A load list and battery details give a starting estimate. Existing battery condition matters.",
+    "services": [
+      "inverter-installation",
+      "battery-installation",
+      "electrical-load-assessment"
+    ],
+    "published": true
+  },
+  {
+    "name": "Kosad",
+    "slug": "electrician-in-kosad",
+    "near": [
+      "Amroli",
+      "Singanpor",
+      "Katargam"
+    ],
+    "summary": "For a Kosad building entrance, mark the route from the door to the nearest indoor bell and note whether a shared gate is involved.",
+    "question": "Can a video bell cover the gate?",
+    "answer": "Review the view, network reach and building permission before choosing the mounting point.",
+    "services": [
+      "video-doorbell-installation",
+      "cctv-camera-installation",
+      "outdoor-and-garden-lighting"
+    ],
+    "published": true
+  },
+  {
+    "name": "Singanpor",
+    "slug": "electrician-in-singanpor",
+    "near": [
+      "Katargam",
+      "Ved Road",
+      "Dabholi"
+    ],
+    "summary": "For a Singanpor property with recurring trips, record whether the problem follows rain, a particular appliance or a time of day.",
+    "question": "Should I send a board photo?",
+    "answer": "Only use an existing photo or one taken from a safe distance without opening the panel.",
+    "services": [
+      "electrical-fault-finding",
+      "rccb-and-rcbo-installation",
+      "short-circuit-repair"
+    ],
+    "published": true
+  },
+  {
+    "name": "Ichchhapor",
+    "slug": "electrician-in-ichchhapor",
+    "near": [
+      "Hazira",
+      "Pal",
+      "Adajan"
+    ],
+    "summary": "For an Ichchhapor office or site visit, share the correct access road, security gate and induction requirements before arranging a time.",
+    "question": "Can an assessment cover several buildings?",
+    "answer": "Give each building a separate job list and indicate shared supply points.",
+    "services": [
+      "electrical-maintenance",
+      "commercial-electrician",
+      "electrical-safety-inspection"
+    ],
+    "published": true
+  },
+  {
+    "name": "Hazira",
+    "slug": "electrician-in-hazira",
+    "near": [
+      "Ichchhapor",
+      "Pal",
+      "Adajan"
+    ],
+    "summary": "For Hazira, confirm the exact site and access restrictions first. Restricted facilities may require approved contractors and separate work permits.",
+    "question": "Can a visit be confirmed without a gate pass?",
+    "answer": "Where a pass is required, arrange it with site management before travel.",
+    "services": [
+      "commercial-electrician",
+      "office-electrical-installation",
+      "electrical-load-assessment"
+    ],
+    "published": true
+  },
+  {
+    "name": "Dumas",
+    "slug": "electrician-in-dumas",
+    "near": [
+      "Dumas Road",
+      "Magdalla",
+      "Piplod"
+    ],
+    "summary": "For an outdoor lighting job in Dumas, describe salt exposure, direct rain and whether the property is occupied throughout the year.",
+    "question": "What if the property is usually locked?",
+    "answer": "Arrange a keyholder and agree which outdoor areas need access during the visit.",
+    "services": [
+      "outdoor-and-garden-lighting",
+      "electrical-maintenance",
+      "electrical-safety-inspection"
+    ],
+    "published": true
+  },
+  {
+    "name": "Puna",
+    "slug": "electrician-in-puna",
+    "near": [
+      "Magob",
+      "Varachha",
+      "Parvat Patiya"
+    ],
+    "summary": "For a Puna apartment with new smart switches, note which lights share controls and whether the family needs manual switches in each room.",
+    "question": "Can we upgrade just one room?",
+    "answer": "Choose a trial room and check wall box and device compatibility before expanding.",
+    "services": [
+      "smart-home-automation",
+      "switchboard-installation",
+      "led-light-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Limbayat",
+    "slug": "electrician-in-limbayat",
+    "near": [
+      "Udhna",
+      "Godadara",
+      "Dindoli"
+    ],
+    "summary": "For a Limbayat repair, list which sockets feel loose or have stopped working and whether the plate is part of a matching set.",
+    "question": "Can you match an existing switch plate?",
+    "answer": "Share the series name from a spare box or an existing photo where available.",
+    "services": [
+      "switch-and-socket-repair",
+      "electrical-repair",
+      "switchboard-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Ved Road",
+    "slug": "electrician-in-ved-road",
+    "near": [
+      "Katargam",
+      "Singanpor",
+      "Dabholi"
+    ],
+    "summary": "Along Ved Road, specify the nearest junction and building gate. For staircase repairs, list the floors and the switches that normally control each light.",
+    "question": "Can two entrances control the same light?",
+    "answer": "Describe the desired switching points so the existing routing can be assessed.",
+    "services": [
+      "led-light-installation",
+      "house-wiring",
+      "switchboard-installation"
+    ],
+    "published": true
+  },
+  {
+    "name": "Dabholi",
+    "slug": "electrician-in-dabholi",
+    "near": [
+      "Ved Road",
+      "Katargam",
+      "Singanpor"
+    ],
+    "summary": "For a Dabholi balcony or festival display, include the length of each edge, the floor level and the building rules for temporary decorations.",
+    "question": "What if access is only from inside?",
+    "answer": "Mention fixed grilles and restricted edges so safe mounting options can be reviewed.",
+    "services": [
+      "festival-lighting-installation",
+      "decorative-lighting",
+      "outdoor-and-garden-lighting"
+    ],
+    "published": true
+  }
+]
